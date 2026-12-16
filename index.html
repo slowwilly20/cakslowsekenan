@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cak Slow Sekenan — Hape Second Jujur, COD Blora</title>
+<meta name="description" content="Jual beli hape second COD Blora. Dicek bareng, kondisi dibuka apa adanya. Plus jasa root, custom ROM, flash, dan perbaikan bootloop.">
+<style>
+:root{
+  --bg:#070b12; --bg2:#0b1220; --panel:#0e1626; --line:#1c2a44;
+  --teks:#eef3fb; --redup:#9db0cc; --elektrik:#c6ff3d; --cyan:#38e1ff;
+  --wa:#22c55e; --wa-gelap:#16a34a; --kuning:#ffd23d;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--teks);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+.bungkus{max-width:1120px;margin:0 auto;padding:0 22px}
+::selection{background:var(--elektrik);color:#0a1200}
+
+/* ===== bilah atas ===== */
+.bilah{position:sticky;top:0;z-index:50;background:rgba(7,11,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bilah-isi{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0}
+.logo{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.02em;font-size:18px;text-decoration:none}
+.logo-merek{width:38px;height:38px;border-radius:10px;background:var(--elektrik);color:#0a1200;display:grid;place-items:center;font-size:20px;font-weight:900;box-shadow:0 0 22px rgba(198,255,61,.45)}
+.logo small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.22em;color:var(--cyan);text-transform:uppercase}
+.menu{display:flex;gap:22px;font-size:14.5px;font-weight:600}
+.menu a{color:var(--redup);text-decoration:none}
+.menu a:hover{color:var(--elektrik)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 24px;border-radius:999px;font-weight:800;font-size:15.5px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 28px rgba(34,197,94,.35)}
+.btn-wa:hover{background:var(--wa-gelap)}
+.btn-garis{background:transparent;color:var(--teks);border:1.5px solid var(--line)}
+.btn-garis:hover{border-color:var(--elektrik);color:var(--elektrik)}
+.btn-kecil{min-height:42px;padding:9px 18px;font-size:14px}
+
+/* ===== hero ===== */
+.hero{position:relative;padding:72px 0 60px;background:
+  radial-gradient(700px 380px at 85% -5%,rgba(56,225,255,.16),transparent 60%),
+  radial-gradient(640px 420px at -10% 30%,rgba(198,255,61,.12),transparent 60%),
+  linear-gradient(180deg,var(--bg2),var(--bg))}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.lencana{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(14,22,38,.7);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:700;color:var(--cyan)}
+.lencana i{width:8px;height:8px;border-radius:50%;background:var(--elektrik);box-shadow:0 0 10px var(--elektrik);animation:denyut 1.6s infinite}
+@keyframes denyut{50%{opacity:.35}}
+h1{font-size:clamp(44px,7.2vw,84px);line-height:.98;font-weight:900;letter-spacing:-.015em;margin:20px 0 18px;text-transform:uppercase}
+h1 .garis-teks{color:transparent;-webkit-text-stroke:2px var(--elektrik)}
+h1 .isi{color:var(--elektrik)}
+.janji{font-size:clamp(16.5px,2vw,19px);color:var(--redup);max-width:34em}
+.janji b{color:var(--teks)}
+.tombol-hero{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+.catatan-kecil{margin-top:14px;font-size:13.5px;color:var(--redup)}
+.catatan-kecil b{color:var(--kuning)}
+.angka{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.angka div b{display:block;font-size:26px;font-weight:900;color:var(--elektrik)}
+.angka div span{font-size:13px;color:var(--redup)}
+
+/* hape CSS */
+.hape-bingkai{justify-self:center;position:relative}
+.hape{width:272px;height:552px;border-radius:42px;background:#05080f;border:3px solid #263650;box-shadow:0 34px 80px rgba(0,0,0,.65),0 0 0 8px rgba(56,225,255,.05),0 0 60px rgba(56,225,255,.14);padding:14px;transform:rotate(3deg)}
+.layar{height:100%;border-radius:30px;background:linear-gradient(165deg,#10203c,#0a1424 55%,#0d1d12);padding:22px 18px;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.layar::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.07) 45%,transparent 60%)}
+.kamera{width:74px;height:20px;border-radius:999px;background:#05080f;margin:0 auto 18px}
+.layar-kecil{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--cyan);font-weight:800}
+.layar-besar{font-size:31px;font-weight:900;line-height:1.05;margin:8px 0 14px}
+.layar-besar em{font-style:normal;color:var(--elektrik)}
+.cek-baris{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:13px;padding:10px 12px;margin-top:9px;font-size:13.5px;font-weight:600}
+.cek-baris .ok{width:21px;height:21px;flex:none;border-radius:50%;background:var(--elektrik);color:#0a1200;display:grid;place-items:center;font-size:12px;font-weight:900}
+.layar-bawah{margin-top:auto;background:var(--wa);color:#fff;text-align:center;font-weight:800;border-radius:14px;padding:13px;font-size:14.5px}
+.stiker{position:absolute;background:var(--kuning);color:#231a00;font-weight:900;font-size:13.5px;padding:9px 15px;border-radius:999px;transform:rotate(-7deg);box-shadow:0 12px 28px rgba(0,0,0,.45);z-index:2}
+.stiker.satu{top:26px;left:-34px}
+.stiker.dua{bottom:52px;right:-30px;background:var(--cyan);color:#00222b;transform:rotate(6deg)}
+
+/* pita jalan */
+.pita{border-block:1px solid var(--line);background:#0a111f;overflow:hidden;padding:13px 0}
+.pita-jalur{display:flex;gap:44px;white-space:nowrap;font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--redup);animation:jalan 26s linear infinite;width:max-content}
+.pita-jalur b{color:var(--elektrik)}
+@keyframes jalan{to{transform:translateX(-50%)}}
+
+/* ===== bagian umum ===== */
+section{padding:78px 0}
+.judul-kecil{font-size:12.5px;font-weight:900;letter-spacing:.26em;text-transform:uppercase;color:var(--cyan)}
+h2{font-size:clamp(31px,4.6vw,50px);line-height:1.08;font-weight:900;letter-spacing:-.01em;margin:12px 0 14px}
+h2 em{font-style:normal;color:var(--elektrik)}
+.pengantar{color:var(--redup);max-width:44em;font-size:16.5px}
+.pengantar b{color:var(--teks)}
+
+/* stok */
+.grid-stok{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.kartu-stok{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:24px;position:relative;overflow:hidden}
+.kartu-stok::before{content:"CONTOH";position:absolute;top:16px;right:-30px;background:var(--kuning);color:#231a00;font-size:11px;font-weight:900;letter-spacing:.18em;padding:5px 36px;transform:rotate(38deg)}
+.kartu-stok .ikon-hape{width:52px;height:86px;border:2.5px solid var(--cyan);border-radius:12px;margin-bottom:18px;position:relative;opacity:.9}
+.kartu-stok .ikon-hape::after{content:"";position:absolute;left:50%;bottom:6px;transform:translateX(-50%);width:16px;height:3.5px;border-radius:99px;background:var(--cyan)}
+.kartu-stok h3{font-size:20px;font-weight:800}
+.kartu-stok p{color:var(--redup);font-size:14.5px;margin-top:6px}
+.kartu-stok .tanya{display:inline-block;margin-top:16px;font-weight:800;color:var(--elektrik);text-decoration:none;font-size:14.5px}
+.kotak-stok{margin-top:26px;border:1.5px dashed #33507c;border-radius:22px;padding:28px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;background:rgba(56,225,255,.04)}
+.kotak-stok h3{font-size:22px;font-weight:900}
+.kotak-stok p{color:var(--redup);max-width:36em;margin-top:4px}
+
+/* COD */
+.langkah{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:38px}
+.langkah article{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px 22px}
+.langkah .no{font-size:44px;font-weight:900;color:transparent;-webkit-text-stroke:1.8px var(--cyan);line-height:1}
+.langkah h3{font-size:18.5px;font-weight:800;margin:14px 0 7px}
+.langkah p{color:var(--redup);font-size:14.5px}
+
+/* checklist */
+.cek-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:38px}
+.cek-item{display:flex;gap:15px;align-items:flex-start;text-align:left;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;color:var(--teks);cursor:pointer;font:inherit;transition:border-color .15s ease,background .15s ease}
+.cek-item:hover{border-color:#33507c}
+.cek-item .kotak{width:27px;height:27px;flex:none;border-radius:8px;border:2px solid #33507c;display:grid;place-items:center;font-weight:900;color:transparent;margin-top:2px;transition:all .15s ease}
+.cek-item.sudah{border-color:rgba(198,255,61,.55);background:rgba(198,255,61,.05)}
+.cek-item.sudah .kotak{background:var(--elektrik);border-color:var(--elektrik);color:#0a1200}
+.cek-item h3{font-size:17px;font-weight:800}
+.cek-item p{color:var(--redup);font-size:14.5px;margin-top:3px}
+.skor{margin-top:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:#0a1424;border:1px solid var(--line);border-radius:18px;padding:20px 24px}
+.skor b{font-size:19px}
+.skor .batang{flex:1;min-width:180px;height:12px;border-radius:99px;background:#16233c;overflow:hidden}
+.skor .isi-batang{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--elektrik));border-radius:99px;transition:width .35s ease}
+.skor span{color:var(--redup);font-size:14px}
+
+/* jasa */
+.jasa-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:38px}
+.jasa{background:linear-gradient(170deg,#101c31,#0b1322);border:1px solid var(--line);border-radius:22px;padding:26px 22px}
+.jasa .simbol{font-size:30px;line-height:1}
+.jasa h3{font-size:19px;font-weight:800;margin:15px 0 7px}
+.jasa p{color:var(--redup);font-size:14.5px}
+.peringatan{margin-top:22px;border-left:4px solid var(--kuning);background:rgba(255,210,61,.06);border-radius:0 16px 16px 0;padding:18px 22px;color:var(--redup);font-size:15px}
+.peringatan b{color:var(--teks)}
+
+/* konten */
+.konten-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.konten{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px 24px;text-decoration:none;display:block;transition:border-color .15s ease,transform .15s ease}
+.konten:hover{border-color:var(--elektrik);transform:translateY(-3px)}
+.konten .platform{font-size:12px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan)}
+.konten h3{font-size:20px;font-weight:800;margin:10px 0 7px}
+.konten p{color:var(--redup);font-size:14.5px}
+.konten .panah{display:inline-block;margin-top:15px;font-weight:800;color:var(--elektrik);font-size:14.5px}
+
+/* tanya jawab */
+details{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:19px 22px;margin-top:13px}
+summary{cursor:pointer;font-weight:800;font-size:16.5px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--elektrik);font-size:21px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--redup);margin-top:10px;font-size:15px;max-width:52em}
+
+/* penutup + kaki */
+.penutup{text-align:center;background:radial-gradient(620px 320px at 50% 0%,rgba(198,255,61,.13),transparent 65%)}
+.penutup h2{font-size:clamp(36px,6vw,64px);text-transform:uppercase}
+.penutup p{color:var(--redup);max-width:36em;margin:0 auto}
+footer{border-top:1px solid var(--line);padding:36px 0 96px;color:var(--redup);font-size:14px}
+.kaki{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+.kaki b{color:var(--teks)}
+
+/* bilah bawah hape */
+.bilah-bawah{position:fixed;left:14px;right:14px;bottom:14px;z-index:60;display:none;gap:10px}
+.bilah-bawah .btn{flex:1;box-shadow:0 16px 36px rgba(0,0,0,.55)}
+
+.muncul{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.muncul.tampak{opacity:1;transform:none}
+
+@media(max-width:920px){
+  .menu{display:none}
+  .hero{padding:48px 0 52px}
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .grid-stok,.konten-grid{grid-template-columns:1fr}
+  .langkah,.jasa-grid{grid-template-columns:1fr 1fr}
+  .cek-grid{grid-template-columns:1fr}
+  section{padding:58px 0}
+  .bilah-bawah{display:flex}
+  .stiker.satu{left:-6px}.stiker.dua{right:-6px}
+}
+@media(max-width:520px){
+  .langkah,.jasa-grid{grid-template-columns:1fr}
+  .hape{width:248px;height:508px}
+  .angka{gap:24px}
+}
+</style>
+<noscript><style>.muncul{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+
+<header class="bilah">
+  <div class="bungkus bilah-isi">
+    <a class="logo" href="#">
+      <span class="logo-merek">C</span>
+      <span>Cak Slow<small>Sekenan · Blora</small></span>
+    </a>
+    <nav class="menu">
+      <a href="#stok">Stok</a>
+      <a href="#cod">Cara COD</a>
+      <a href="#cek">Cek Hape</a>
+      <a href="#jasa">Jasa Software</a>
+      <a href="#konten">Konten</a>
+    </nav>
+    <a class="btn btn-wa btn-kecil" href="https://wa.me/6281252110549?text=Halo%20Cak%20Slow%2C%20saya%20mau%20tanya%20stok%20hape%20second%20hari%20ini." target="_blank" rel="noopener">Chat WhatsApp</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="bungkus hero-grid">
+    <div>
+      <span class="lencana"><i></i> COD Blora · Ngawen dan sekitarnya</span>
+      <h1>Hape second,<br><span class="garis-teks">kondisi</span><br><span class="isi">dibuka jujur.</span></h1>
+      <p class="janji">Di sini hape bekas tidak dipoles pakai kata-kata manis. <b>Minusnya disebut, baterainya dicek, IMEI-nya ditunjukkan</b> — baru sampean putuskan. Ketemu langsung, pegang sendiri, cocok baru bayar.</p>
+      <div class="tombol-hero">
+        <a class="btn btn-wa" href="https://wa.me/6281252110549?text=Halo%20Cak%20Slow%2C%20saya%20mau%20tanya%20stok%20hape%20second%20hari%20ini." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+          Tanya stok hari ini
+        </a>
+        <a class="btn btn-garis" href="#cek">Lihat cara ceknya ↓</a>
+      </div>
+      <p class="catatan-kecil">Nomor WhatsApp: <b>0812-5211-0549</b> <span>(placeholder — diganti nomor asli)</span></p>
+      <div class="angka">
+        <div><b>COD</b><span>ketemu &amp; cek langsung</span></div>
+        <div><b>8 titik</b><span>cek sebelum bayar</span></div>
+        <div><b>Harian</b><span>reel + kartu edukasi</span></div>
+      </div>
+    </div>
+    <div class="hape-bingkai" aria-hidden="true">
+      <span class="stiker satu">Minus disebut ✓</span>
+      <span class="stiker dua">Cek bareng ✓</span>
+      <div class="hape">
+        <div class="layar">
+          <div class="kamera"></div>
+          <p class="layar-kecil">Cak Slow Sekenan</p>
+          <p class="layar-besar">Sudah dicek,<br><em>baru dijual.</em></p>
+          <div class="cek-baris"><span class="ok">✓</span> IMEI terdaftar</div>
+          <div class="cek-baris"><span class="ok">✓</span> Baterai sehat</div>
+          <div class="cek-baris"><span class="ok">✓</span> Layar bersih</div>
+          <div class="cek-baris"><span class="ok">✓</span> Akun sudah keluar</div>
+          <div class="layar-bawah">COD Blora — cocok, bayar</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="pita" aria-hidden="true">
+  <div class="pita-jalur" id="pita"></div>
+</div>
+
+<section id="stok">
+  <div class="bungkus">
+    <p class="judul-kecil muncul">Stok</p>
+    <h2 class="muncul">Stok berubah tiap hari,<br><em>jangan percaya daftar lama.</em></h2>
+    <p class="pengantar muncul">Hape second itu barang satu-satu: hari ini ada, besok bisa sudah pindah tangan. Makanya halaman ini <b>tidak memajang daftar stok yang belum tentu masih ada</b>. Tanya stok hari ini lewat WhatsApp — dijawab apa adanya, termasuk kalau yang sampean cari sedang kosong.</p>
+    <div class="grid-stok">
+      <article class="kartu-stok muncul">
+        <div class="ikon-hape"></div>
+        <h3>Kelas harian</h3>
+        <p>Buat chat, sosmed, dan kerja ringan. Yang penting baterai masih waras dan sinyal aman.</p>
+        <a class="tanya" href="https://wa.me/6281252110549?text=Halo%20Cak%20Slow%2C%20ada%20stok%20hape%20kelas%20harian%20hari%20ini%3F" target="_blank" rel="noopener">Tanya yang ready →</a>
+      </article>
+      <article class="kartu-stok muncul">
+        <div class="ikon-hape"></div>
+        <h3>Kelas kamera</h3>
+        <p>Buat yang suka foto dan video. Lensa, fokus, dan hasil jepretan dicek di depan sampean.</p>
+        <a class="tanya" href="https://wa.me/6281252110549?text=Halo%20Cak%20Slow%2C%20ada%20stok%20hape%20kamera%20bagus%20hari%20ini%3F" target="_blank" rel="noopener">Tanya yang ready →</a>
+      </article>
+      <article class="kartu-stok muncul">
+        <div class="ikon-hape"></div>
+        <h3>Kelas gaming</h3>
+        <p>Buat main tanpa drama. Performa dan panasnya diuji, bukan cuma dibaca dari brosur.</p>
+        <a class="tanya" href="https://wa.me/6281252110549?text=Halo%20Cak%20Slow%2C%20ada%20stok%20hape%20gaming%20hari%20ini%3F" target="_blank" rel="noopener">Tanya yang ready →</a>
+      </article>
+    </div>
+    <div class="kotak-stok muncul">
+      <div>
+        <h3>Cari tipe tertentu?</h3>
+        <p>Sebutkan tipe dan kisaran dana sampean. Kalau sedang tidak ada, kami bilang tidak ada — dan dikabari kalau nanti masuk.</p>
+      </div>
+      <a class="btn btn-wa" href="https://wa.me/6281252110549?text=Halo%20Cak%20Slow%2C%20saya%20cari%20hape%20second%20tipe%20..." target="_blank" rel="noopener">Titip cari via WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="cod" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="bungkus">
+    <p class="judul-kecil muncul">Cara COD aman</p>
+    <h2 class="muncul">Ketemu, cek, cocok,<br><em>baru bayar.</em></h2>
+    <p class="pengantar muncul">COD itu bukan cuma soal bayar di tempat. Ini kesempatan sampean <b>memegang dan menguji hape-nya sendiri</b> sebelum uang berpindah tangan. Manfaatkan betul-betul.</p>
+    <div class="langkah">
+      <article class="muncul"><p class="no">01</p><h3>Chat dulu</h3><p>Tanya stok, kondisi, dan minusnya lewat WhatsApp. Minta foto/video kondisi aslinya sebelum berangkat.</p></article>
+      <article class="muncul"><p class="no">02</p><h3>Janjian tempat ramai</h3><p>Pilih tempat terang dan ramai di sekitar Blora. Datang santai, tidak usah terburu-buru.</p></article>
+      <article class="muncul"><p class="no">03</p><h3>Cek bareng-bareng</h3><p>Jalankan checklist di bawah ini satu per satu. Ada yang ragu? Tanyakan di tempat, jangan disimpan.</p></article>
+      <article class="muncul"><p class="no">04</p><h3>Cocok baru bayar</h3><p>Kalau tidak cocok, bilang saja baik-baik. Tidak ada kewajiban membeli hanya karena sudah ketemu.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="cek">
+  <div class="bungkus">
+    <p class="judul-kecil muncul">Checklist cek hape bekas</p>
+    <h2 class="muncul">Delapan titik ini<br><em>jangan sampai kelewat.</em></h2>
+    <p class="pengantar muncul">Ini checklist yang sama dengan yang kami pakai dan kami ajarkan di konten harian. <b>Ketuk tiap baris</b> saat sampean memeriksanya — biar tidak ada yang terlupa di lokasi COD.</p>
+    <div class="cek-grid" id="cekGrid">
+      <button class="cek-item" type="button"><span class="kotak">✓</span><span><h3>IMEI terdaftar</h3><p>Tekan *#06#, cocokkan nomornya dengan dus/bodi, lalu pastikan terdaftar resmi. IMEI bermasalah bisa bikin sinyal hilang sewaktu-waktu.</p></span></button>
+      <button class="cek-item" type="button"><span class="kotak">✓</span><span><h3>Baterai masih sehat</h3><p>Cek battery health bila tersedia, lihat persentase turunnya saat dipakai beberapa menit, dan pastikan bodi tidak menggembung.</p></span></button>
+      <button class="cek-item" type="button"><span class="kotak">✓</span><span><h3>Layar bersih &amp; responsif</h3><p>Buka layar putih dan hitam penuh: cari bercak, garis, atau bayangan. Geser ikon ke semua sudut untuk menguji sentuhnya.</p></span></button>
+      <button class="cek-item" type="button"><span class="kotak">✓</span><span><h3>Kamera depan-belakang</h3><p>Jepret foto dan rekam video pendek. Periksa fokus, hasil buram, bintik di lensa, dan suara hasil rekamannya.</p></span></button>
+      <button class="cek-item" type="button"><span class="kotak">✓</span><span><h3>Speaker, mic &amp; tombol</h3><p>Putar lagu, telepon sebentar, tekan semua tombol fisik. Suara pecah atau tombol seret itu tanda minta perhatian.</p></span></button>
+      <button class="cek-item" type="button"><span class="kotak">✓</span><span><h3>Sinyal &amp; pengisian</h3><p>Masukkan kartu sampean sendiri, coba data dan telepon. Colokkan charger: pastikan mengisi normal, tidak putus-nyambung.</p></span></button>
+      <button class="cek-item" type="button"><span class="kotak">✓</span><span><h3>Akun sudah keluar semua</h3><p>Pastikan akun Google/iCloud pemilik lama sudah keluar dan hape sudah reset. Hape terkunci akun itu repotnya panjang.</p></span></button>
+      <button class="cek-item" type="button"><span class="kotak">✓</span><span><h3>Fisik sesuai cerita</h3><p>Cocokkan lecet, retak, dan bekas bongkaran dengan yang diceritakan penjual. Cerita dan barang harus sama.</p></span></button>
+    </div>
+    <div class="skor muncul">
+      <b id="skorTeks">0 dari 8 titik tercek</b>
+      <div class="batang"><div class="isi-batang" id="isiBatang"></div></div>
+      <span id="skorPesan">Mulai dari IMEI, pelan-pelan saja.</span>
+    </div>
+  </div>
+</section>
+
+<section id="jasa" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="bungkus">
+    <p class="judul-kecil muncul">Jasa software</p>
+    <h2 class="muncul">Hape lama, <em>napas baru.</em></h2>
+    <p class="pengantar muncul">Selain jual beli, kami juga mengerjakan urusan software hape. Ceritakan dulu keluhannya lewat WhatsApp — <b>kalau memang tidak bisa atau tidak layak dikerjakan, kami bilang terus terang.</b></p>
+    <div class="jasa-grid">
+      <article class="jasa muncul"><p class="simbol">⚡</p><h3>Root</h3><p>Akses penuh untuk yang paham risikonya. Dijelaskan dulu untung-ruginya sebelum dikerjakan.</p></article>
+      <article class="jasa muncul"><p class="simbol">🧩</p><h3>Custom ROM</h3><p>Ganti sistem biar lebih ringan dan segar, disesuaikan dengan tipe dan kebutuhan hape sampean.</p></article>
+      <article class="jasa muncul"><p class="simbol">🔄</p><h3>Flash</h3><p>Pasang ulang sistem yang bermasalah, error, atau mau dikembalikan ke kondisi bersih.</p></article>
+      <article class="jasa muncul"><p class="simbol">🛟</p><h3>Bootloop</h3><p>Hape nyangkut di logo dan tidak mau masuk? Bawa ceritanya, kita lihat peluang hidupnya.</p></article>
+    </div>
+    <p class="peringatan muncul"><b>Penting:</b> urusan software selalu ada risiko data hilang. Cadangkan dulu foto dan data penting sampean sebelum hape dikerjakan. Kami ingatkan lagi sebelum mulai.</p>
+  </div>
+</section>
+
+<section id="konten">
+  <div class="bungkus">
+    <p class="judul-kecil muncul">Konten edukasi harian</p>
+    <h2 class="muncul">Belajar dulu,<br><em>baru beli.</em></h2>
+    <p class="pengantar muncul">Setiap hari kami tayang <b>satu reel dan satu kartu edukasi</b> soal hape second: cara cek IMEI, membaca baterai, mengenali layar bermasalah, dan jebakan lain yang sering bikin pembeli menyesal. Ikuti yang paling sering sampean buka.</p>
+    <div class="konten-grid">
+      <a class="konten muncul" href="https://www.youtube.com/results?search_query=Cak+Slow+Sekenan" target="_blank" rel="noopener">
+        <p class="platform">YouTube</p>
+        <h3>Cak Slow Sekenan</h3>
+        <p>Reel dan video edukasi cek hape bekas, tayang harian.</p>
+        <span class="panah">Tonton di YouTube →</span>
+      </a>
+      <a class="konten muncul" href="https://www.facebook.com/search/top?q=Cak%20Slow" target="_blank" rel="noopener">
+        <p class="platform">Facebook</p>
+        <h3>Page Cak Slow</h3>
+        <p>Kartu edukasi dan reel harian, gampang dibagikan ke keluarga.</p>
+        <span class="panah">Ikuti di Facebook →</span>
+      </a>
+      <a class="konten muncul" href="https://www.tiktok.com/search?q=Cak%20Slow%20Sekenan" target="_blank" rel="noopener">
+        <p class="platform">TikTok</p>
+        <h3>Cak Slow Sekenan</h3>
+        <p>Potongan edukasi singkat buat yang suka scroll cepat.</p>
+        <span class="panah">Lihat di TikTok →</span>
+      </a>
+    </div>
+    <p class="catatan-kecil muncul" style="margin-top:18px">Tautan di atas masih <b>pencarian nama channel</b> — diganti alamat channel persisnya sesudah dikonfirmasi.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="bungkus">
+    <p class="judul-kecil muncul">Tanya-jawab</p>
+    <h2 class="muncul">Yang sering <em>ditanyakan</em></h2>
+    <details class="muncul"><summary>Bisa COD di mana saja?</summary><p>Kami berbasis di Ngawen, Blora, dan COD di sekitar Blora. Titik pastinya janjian lewat WhatsApp — pilih tempat yang terang, ramai, dan nyaman buat cek hape pelan-pelan.</p></details>
+    <details class="muncul"><summary>Kalau pas COD ternyata tidak cocok, bagaimana?</summary><p>Tidak apa-apa, bilang saja baik-baik. COD itu kesempatan sampean memeriksa; tidak ada kewajiban membeli hanya karena sudah ketemu.</p></details>
+    <details class="muncul"><summary>Bisa tukar tambah?</summary><p>Tanyakan lewat WhatsApp sambil sebutkan tipe dan kondisi hape sampean. Bisa atau tidaknya tergantung stok dan kondisi barangnya — dijawab apa adanya.</p></details>
+    <details class="muncul"><summary>Hape saya bootloop, masih bisa ditolong?</summary><p>Seringnya masih bisa, tergantung penyebabnya. Ceritakan kronologinya lewat WhatsApp dulu. Ingat: cadangkan data penting, karena pengerjaan software berisiko menghilangkan data.</p></details>
+    <details class="muncul"><summary>Kenapa stoknya tidak dipajang di halaman ini?</summary><p>Karena stok hape second berubah tiap hari dan tiap unit cuma satu. Daftar yang basi cuma bikin kecewa. Tanya stok hari ini lewat WhatsApp, jawabannya yang paling baru.</p></details>
+  </div>
+</section>
+
+<section class="penutup" style="border-top:1px solid var(--line)">
+  <div class="bungkus">
+    <p class="judul-kecil muncul">Mulai dari chat</p>
+    <h2 class="muncul">Tanya dulu,<br><span style="color:var(--elektrik)">tidak wajib beli.</span></h2>
+    <p class="muncul">Sebutkan kebutuhan dan kisaran dana sampean. Kami jawab stok yang benar-benar ada hari ini, lengkap dengan minusnya.</p>
+    <div class="tombol-hero muncul" style="justify-content:center">
+      <a class="btn btn-wa" href="https://wa.me/6281252110549?text=Halo%20Cak%20Slow%2C%20saya%20mau%20tanya%20stok%20hape%20second%20hari%20ini." target="_blank" rel="noopener">Chat WhatsApp 0812-5211-0549</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="bungkus kaki">
+    <p><b>Cak Slow Sekenan</b> · Hape second jujur, COD Blora</p>
+    <p>Ngawen, Blora · WhatsApp 0812-5211-0549 <span>(placeholder)</span></p>
+    <p>cakslowsekenan.tech</p>
+  </div>
+</footer>
+
+<div class="bilah-bawah">
+  <a class="btn btn-garis" href="#cek" style="background:rgba(11,18,32,.92)">Checklist cek</a>
+  <a class="btn btn-wa" href="https://wa.me/6281252110549?text=Halo%20Cak%20Slow%2C%20saya%20mau%20tanya%20stok%20hape%20second%20hari%20ini." target="_blank" rel="noopener">Tanya stok</a>
+</div>
+
+<script>
+// pita berjalan
+(function(){
+  var kata=["COD Blora","Minus disebut","IMEI dicek","Baterai diuji","Akun bersih","Root · Custom ROM · Flash","Bootloop ditolong","Edukasi harian"];
+  var html=kata.map(function(k){return "<span><b>◆</b> "+k+"</span>"}).join("");
+  document.getElementById("pita").innerHTML=html+html;
+})();
+// checklist interaktif
+(function(){
+  var items=document.querySelectorAll(".cek-item");
+  var teks=document.getElementById("skorTeks"), batang=document.getElementById("isiBatang"), pesan=document.getElementById("skorPesan");
+  function perbarui(){
+    var n=document.querySelectorAll(".cek-item.sudah").length;
+    teks.textContent=n+" dari "+items.length+" titik tercek";
+    batang.style.width=(n/items.length*100)+"%";
+    pesan.textContent = n===0 ? "Mulai dari IMEI, pelan-pelan saja."
+      : n<items.length ? "Bagus, lanjutkan sisanya. Jangan terburu-buru."
+      : "Lengkap. Kalau semua aman, silakan putuskan dengan tenang.";
+  }
+  items.forEach(function(el){ el.addEventListener("click",function(){ el.classList.toggle("sudah"); perbarui(); }); });
+  perbarui();
+})();
+// animasi muncul
+(function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("tampak");io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll(".muncul").forEach(function(el){io.observe(el);});
+})();
+</script>
+</body>
+</html>
