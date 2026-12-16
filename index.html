@@ -424,5 +424,44 @@ footer{border-top:1px solid var(--line);padding:36px 0 96px;color:var(--redup);f
   document.querySelectorAll(".muncul").forEach(function(el){io.observe(el);});
 })();
 </script>
+<script>
+// Corong domain (16 Des 2026): WA jangan buta data — pelajaran Sakti Alamsyah.
+// Asal kunjungan dibaca dari ?ref= / ?utm_source= / ?utm_campaign=, disimpan,
+// lalu ditempel sebagai kode di pesan WA. Contoh tautan:
+//   cakslowsekenan.tech/?ref=fb-bio  /  ?ref=ig-bio  /  ?ref=yt-deskripsi
+// Meta Pixel: isi ID dataset Cak Slow di bawah bila sudah dibuat di Meta
+// Business Suite (Events Manager > Dataset). Kosong = tanpa pelacakan pihak ketiga.
+var META_PIXEL_ID="";
+(function(){
+  var p=new URLSearchParams(location.search);
+  var asal=p.get("ref")||p.get("utm_source")||"";
+  var kampanye=p.get("utm_campaign")||"";
+  try{
+    if(asal)localStorage.setItem("asal_kunjungan",asal+(kampanye?"/"+kampanye:""));
+    asal=localStorage.getItem("asal_kunjungan")||asal||"web";
+  }catch(e){ asal=asal||"web"; }
+  document.addEventListener("click",function(ev){
+    var a=ev.target.closest&&ev.target.closest('a[href*="wa.me/"]');
+    if(!a)return;
+    try{
+      var u=new URL(a.href);
+      var teks=u.searchParams.get("text")||"";
+      if(teks.indexOf("[asal:")===-1){
+        u.searchParams.set("text",teks+" [asal: "+asal+"]");
+        a.href=u.toString();
+      }
+    }catch(e){}
+    if(window.fbq)fbq("track","Lead",{content_name:"Cak Slow Sekenan",asal:asal});
+  },true);
+  if(META_PIXEL_ID){
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+    fbq("init",META_PIXEL_ID);fbq("track","PageView");
+  }
+})();
+</script>
 </body>
 </html>
